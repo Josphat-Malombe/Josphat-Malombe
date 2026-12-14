@@ -1,10 +1,5 @@
 - 👋 Hi, I’m @Josphat-Malombe
-- 👀 I’m interested in  Software Engineering, Deep Learning, Astronomy,Physics
- 
-- 🌱 I’m currently learning Software Engineering
-- 💞️ I’m looking to collaborate on just cool space stuff
-- 📫 How to reach me Just say Hi
-- 😄 Pronouns: He,,,Please He,,,Specifically He
+- 👀 Software Engineer
 
 
 <!---
